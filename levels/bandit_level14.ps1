@@ -9,7 +9,7 @@
 # --> data sent to localhost is routed directly back to your computer
 
 # COMMANDS
-# printf "password" | nc localhost 30000
+# cat /etc/bandit_pass/bandit14 | nc localhost 30000
 
 # NOTES
 # nc: "netcat" reads and writes data across TCP or UDP network connections
