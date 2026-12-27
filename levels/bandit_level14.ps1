@@ -15,3 +15,4 @@
 # nc: "netcat" reads and writes data across TCP or UDP network connections
 # equivalent of the cat command, but instead of reading and writing local files,
 # it sends data directly between two network sockets
+# connects to specified port first, then sends and recieves data over that open connection
